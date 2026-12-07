@@ -1,8 +1,19 @@
-# Hi, I'm Aman Varshney 👋
+<h1 align="center">Hi, I'm Aman Varshney 👋</h1>
 
-**Senior Technology Consultant** · SAP Integration Architect · SAP Business AI Platform
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0FAAFF&center=true&vCenter=true&width=640&lines=SAP+Integration+Architect;AI-Augmented+Integration+Design;Clean-Core+%26+Event-Driven+Architecture;SAP+Business+AI+Platform" alt="What I do" />
+</p>
 
-📍 Düsseldorf, Germany &nbsp;|&nbsp; 🏢 SAP &nbsp;|&nbsp; 🎯 Integration + AI Architecture
+<p align="center">
+  <b>Senior Technology Consultant</b> · SAP Integration Architect · SAP Business AI Platform<br/>
+  📍 Düsseldorf, Germany &nbsp;|&nbsp; 🏢 SAP &nbsp;|&nbsp; 🎯 Integration + AI Architecture
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/aman-varshney-9b4a8038"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://community.sap.com/t5/user/viewprofilepage/user-id/150237"><img src="https://img.shields.io/badge/SAP_Community-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Community"/></a>
+  <a href="cv/Aman-Varshney-CV.pdf"><img src="https://img.shields.io/badge/📄_Résumé-2EA44F?style=for-the-badge" alt="Résumé"/></a>
+</p>
 
 ---
 
@@ -11,6 +22,10 @@
 I'm a certified SAP Integration Architect with **10+ years** of experience delivering mission-critical integrations at enterprise scale. I specialise in **SAP Integration Suite** and **SAP Business AI Platform**, with deep expertise in context engineering and AI-augmented integration workflows.
 
 I've led full-lifecycle delivery across **6+ major multi-country S/4HANA programmes** spanning manufacturing, energy, retail, supply chain, transportation, public sector, and life sciences — across **12+ countries**.
+
+🔭 **Currently** — building agentic AI integration patterns with **Joule Studio 2.0**, **MCP Gateway**, and the **Enterprise AI Gateway**, and advising IBP integration architecture for strategic enterprise accounts.
+
+🗣️ **Languages** — English (bilingual) · Hindi (native) · German (A1, A2 in progress)
 
 ---
 
@@ -21,7 +36,39 @@ I've led full-lifecycle delivery across **6+ major multi-country S/4HANA program
 ![Integration Developer](https://img.shields.io/badge/SAP_Certified-Integration_Developer-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![TOGAF](https://img.shields.io/badge/TOGAF-EA_Foundation_(10th_Ed)-4B275F?style=flat-square)
 ![Scrum Master](https://img.shields.io/badge/Scrum_Master-TÜV_SÜD-green?style=flat-square)
-![Methods Expert](https://img.shields.io/badge/Methods_Expert-Virtual_Consulting-grey?style=flat-square)
+
+---
+
+## 🚀 Featured Projects
+
+### 🛡️ Cyber Attack Surface Monitor
+> A custom LeanIX report that visualises an organisation's cyber attack surface across its application landscape — scoring risk and exposure for internet-facing systems. Built for the **SAP LeanIX Vibe Coding Challenge**.
+>
+> `React` · `TypeScript` · `LeanIX GraphQL API` · `Vite`
+
+### 🤖 IBP Exception Copilot
+> Agentic AI architecture for **intelligent supply-chain exception handling** — events from SAP IBP are triaged and actioned autonomously. Submitted to an internal SAP innovation challenge.
+>
+> `n8n` · `SAP AI Core` · `SAP Event Mesh` · `Generative AI Hub`
+
+---
+
+## 💼 Selected Impact
+
+**PI/PO → Integration Suite modernisation**
+- **Challenge:** A legacy PI/PO estate of **~1,100 A2A/B2B/B2G interfaces** approaching end-of-maintenance, with tight latency and cutover constraints.
+- **Approach:** Ran an end-to-end *assess → transform → move* programme (SAP PI 7.4 → PO 7.5 / Cloud Integration); redesigned flows with API-first and event-driven patterns.
+- **Result:** Modernised **~1,100 interfaces**, cut latency by **~45%**, and reduced build/QA time by **30–40%**.
+
+**Greenfield S/4HANA clean-core integration**
+- **Challenge:** A new multi-country landscape needing resilient, standards-based integration from day one.
+- **Approach:** Delivered **90+ iFlows** on clean-core, API-first, event-driven foundations over an 18-month programme.
+- **Result:** Sustained **99.95% availability**.
+
+**IBP Exception Copilot (AI-augmented)**
+- **Challenge:** Manual, slow handling of supply-chain exceptions in SAP IBP.
+- **Approach:** Built an agentic workflow on n8n + SAP AI Core + Event Mesh to triage and resolve exceptions intelligently.
+- **Result:** Automated exception handling — showcased in an internal SAP innovation challenge.
 
 ---
 
@@ -57,7 +104,6 @@ I've led full-lifecycle delivery across **6+ major multi-country S/4HANA program
 | Greenfield programme availability | 99.95% |
 | Latency reduction achieved | 45% |
 | Interfaces migrated (PI/PO) | ~1,100 |
-| Security incident reduction | 35–50% |
 | Build/QA time reduction | 30–40% |
 | Strategic IBP accounts advised | 5 |
 
@@ -102,7 +148,7 @@ I've led full-lifecycle delivery across **6+ major multi-country S/4HANA program
 **Languages & Tools**
 
 ![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Core Java](https://img.shields.io/badge/Core_Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Apache Camel](https://img.shields.io/badge/Apache_Camel-EC6813?style=flat-square)
 
@@ -115,14 +161,14 @@ I've led full-lifecycle delivery across **6+ major multi-country S/4HANA program
 
 ---
 
-## 🎤 Thought Leadership
+## 🎤 Talks & Thought Leadership
 
-- **SAP TechEd 2024** — Co-presenter, session IN280: *SAP IBP Integration with Cloud Systems* (5-star review)
-- **CI Innovation Lab** — Presenter, IBP Time Series Integration sessions (40–50+ participants, 8+ sessions)
-- **SAP Experience Garage** — IBP Exception Copilot submission (n8n Challenge)
-- **SAP LeanIX Vibe Coding Challenge** — Cyber Attack Surface Monitor implementation
-- **SAP Community** — Author, integration patterns and best practices
-- **ArchitectsPlus TURING Cohort** · EA200 trained
+- 🎙️ **SAP TechEd 2024** — Co-presenter, session **IN280**: *SAP IBP Integration with Cloud Systems* (5-star review)
+- 🧪 **CI Innovation Lab** — Presenter, IBP Time Series Integration sessions (40–50+ participants, 8+ sessions)
+- 🏗️ **SAP Experience Garage** — IBP Exception Copilot submission (n8n Challenge)
+- 🛡️ **SAP LeanIX Vibe Coding Challenge** — Cyber Attack Surface Monitor implementation
+- ✍️ **SAP Community** — Author, integration patterns & best practices → [My articles](https://community.sap.com/t5/user/viewprofilepage/user-id/150237)
+- 🎓 **ArchitectsPlus TURING Cohort** · EA200 trained
 
 ---
 
@@ -135,8 +181,11 @@ Jawaharlal Nehru Technological University (JNTU), Hyderabad, India
 
 ## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aman-varshney-9b4a8038)
-[![SAP Community](https://img.shields.io/badge/SAP_Community-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://community.sap.com/t5/user/viewprofilepage/user-id/150237)
+<p align="center">
+  <a href="https://linkedin.com/in/aman-varshney-9b4a8038"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://community.sap.com/t5/user/viewprofilepage/user-id/150237"><img src="https://img.shields.io/badge/SAP_Community-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Community"/></a>
+  <a href="cv/Aman-Varshney-CV.pdf"><img src="https://img.shields.io/badge/📄_Résumé-2EA44F?style=for-the-badge" alt="Résumé"/></a>
+</p>
 
 ---
 
