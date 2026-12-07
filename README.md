@@ -137,7 +137,6 @@ Jawaharlal Nehru Technological University (JNTU), Hyderabad, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aman-varshney-9b4a8038)
 [![SAP Community](https://img.shields.io/badge/SAP_Community-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)](https://community.sap.com/t5/user/viewprofilepage/user-id/150237)
-[![Email](https://img.shields.io/badge/Email-aman.varshney@sap.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aman.varshney@sap.com)
 
 ---
 
